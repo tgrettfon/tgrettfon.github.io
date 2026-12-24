@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>y5k99新视觉影院_沉浸式激光影厅_高端观影体验</title>
+<meta name="description" content="y5k99新视觉影院以全景声激光影厅为核心，提供杜比视界、4K巨幕、环保座椅与在线选座，打造高端沉浸式观影体验，欢迎预约包场与团体购票。">
+<meta name="keywords" content="y5k99新视觉影院,新视觉影院,激光影厅,沉浸式观影体验,巨幕影院,在线选座">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.y5k99-xinshijue.com/">
+<meta property="og:title" content="y5k99新视觉影院_沉浸式激光影厅_高端观影体验">
+<meta property="og:description" content="y5k99新视觉影院以全景声激光影厅为核心，提供杜比视界、4K巨幕、环保座椅与在线选座，打造高端沉浸式观影体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "y5k99新视觉影院",
+  "url": "https://www.y5k99-xinshijue.com/",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
+  "description": "y5k99新视觉影院是一家以激光放映、全景声与4K巨幕为核心的高端影院品牌，提供沉浸式观影体验、在线选座与团体包场服务。",
+  "telephone": "+86-021-6688-9999",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星耀路188号视听中心L5",
+    "addressLocality": "上海",
+    "postalCode": "200120",
+    "addressCountry": "CN"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "02:00"
+  },
+  "amenityFeature": [
+    {"@type":"LocationFeatureSpecification","name":"激光放映","value":true},
+    {"@type":"LocationFeatureSpecification","name":"全景声","value":true},
+    {"@type":"LocationFeatureSpecification","name":"4K巨幕","value":true}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f4f8f;
+  --accent:#f2b705;
+  --accent-2:#e07a3f;
+  --ink:#1a1f2b;
+  --muted:#5b6577;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,42,74,.96);
+  backdrop-filter:blur(10px);
+  color:#eef2fa;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.5px;
+  color:#fff;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(242,183,5,.22);flex:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.45rem;
+  padding:.45rem .85rem;border-radius:10px;border:1px solid rgba(255,255,255,.22);
+  font-size:.9rem;color:#eef2fa;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.1)}
+.nav{width:100%;display:none}
+.nav.open{display:block}
+.nav ul{display:flex;flex-direction:column;gap:.2rem;padding:.6rem 0 .2rem}
+.nav a{
+  display:block;padding:.55rem .75rem;border-radius:10px;font-size:.95rem;
+  color:#dbe4f5;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(242,183,5,.16);color:#fff}
+.header-cta{
+  display:none;
+}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .nav{width:auto;display:block;margin-left:auto}
+  .nav ul{flex-direction:row;gap:.25rem;padding:0}
+  .nav a{padding:.5rem .8rem}
+  .header-cta{
+    display:inline-block;padding:.5rem 1.1rem;border-radius:999px;
+    background:var(--accent);color:#20180a;font-weight:700;font-size:.9rem;
+    transition:transform .18s, box-shadow .18s;
+  }
+  .header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(242,183,5,.35)}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#16223c 0%,#22375f 55%,#0f1a2e 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 78% 12%,rgba(242,183,5,.20),transparent 62%),
+             radial-gradient(700px 380px at 10% 90%,rgba(47,79,143,.55),transparent 65%);
+}
+.hero-inner{
+  position:relative;display:grid;gap:2rem;padding:3.2rem 0 3.6rem;
+  grid-template-columns:1fr;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(.98rem,1.3vw,1.12rem);color:#cfd9ee;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#20180a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,183,5,.34)}
+.btn-ghost{border:1px solid rgba(255,255,255,.38);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.14)}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stat{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.9rem;
+  padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16);
+}
+.hero-stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.6rem);color:var(--accent)}
+.hero-stat span{font-size:.8rem;color:#b9c6e0}
+@media(min-width:900px){
+  .hero-inner{grid-template-columns:1.05fr .95fr;gap:3rem;padding:4.4rem 0 4.8rem}
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.eyebrow{
+  font-size:.78rem;letter-spacing:2.4px;color:var(--brand-2);font-weight:700;
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand)}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media(min-width:640px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+  .grid.cols-4{grid-template-columns:repeat(4,1fr)}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d2e8}
+.card h3{font-size:1.08rem;color:var(--brand);margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#eaf0fb,#d6e2f7);color:var(--brand-2);font-weight:800;
+  margin-bottom:.85rem;font-size:1rem;
+}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;flex:1 1 240px;min-width:220px}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0}
+.search-box button{background:var(--brand);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:600}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--muted);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-hint{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;font-size:.92rem}
+.empty-hint.show{display:block}
+
+/* film cards */
+.film{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.film .thumb{position:relative;overflow:hidden;background:#e9eef8}
+.film .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.film:hover .thumb img{transform:scale(1.05)}
+.film .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,42,74,.88);color:#fff;
+  font-size:.74rem;padding:.24rem .62rem;border-radius:999px;letter-spacing:.5px;
+}
+.film .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film h3{font-size:1.02rem;color:var(--brand);margin:0}
+.film .meta{font-size:.8rem;color:var(--muted)}
+.film p{font-size:.9rem;color:var(--muted);margin:0}
+.film .foot{display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--muted);
+  padding:.34rem .7rem;border-radius:999px;border:1px solid var(--line);transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--brand);background:#fffbf0}
+.like-btn.on{color:#c0392b;border-color:#f0b8b1;background:#fdf1f0}
+.fav-btn.on{color:#a06b00;border-color:#f2d68a;background:#fff9e8}
+.film .price{margin-left:auto;font-weight:800;color:var(--brand);font-size:.95rem}
+
+/* split feature */
+.split{display:grid;gap:1.8rem;align-items:center;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:3rem}}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist li{display:flex;gap:.7rem;padding:.45rem 0;color:var(--muted);font-size:.95rem}
+.checklist li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#ffd84d);color:#20180a;
+  display:grid;place-items:center;font-size:.76rem;font-weight:800;margin-top:.28rem;
+}
+
+/* stats band */
+.stats{background:linear-gradient(135deg,#1b2a4a,#2f4f8f);color:#fff}
+.stats-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
+.stat{text-align:center;padding:1rem .5rem;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--accent);line-height:1.2}
+.stat span{font-size:.85rem;color:#c7d4ea}
+
+/* news list */
+.news{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:820px){.news{grid-template-columns:repeat(2,1fr)}}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.05rem 1.2rem;transition:transform .18s,box-shadow .18s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1rem;margin:.35rem 0 .3rem;color:var(--brand)}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-weight:700;color:var(--brand);font-size:.98rem;
+}
+.faq-q:hover{background:#f7f9fd}
+.faq-q .sign{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:#eef2fa;color:var(--brand-2);display:grid;place-items:center;font-size:1rem;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--accent);color:#20180a}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;color:var(--muted);font-size:.93rem}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#f2b705,#e07a3f);color:#1a1408;text-align:center}
+.cta h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+.cta p{max-width:62ch;margin-inline:auto;color:#3a2c0d}
+.cta .btn-dark{background:#1b2a4a;color:#fff}
+.cta .btn-dark:hover{box-shadow:0 10px 24px rgba(27,42,74,.35)}
+
+/* footer */
+.site-footer{background:#101a2c;color:#aebad0;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer li{padding:.24rem 0}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8794ad;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b2a4a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(27,42,74,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-2)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>y5k99新视觉影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      ☰ 菜单
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#experience">核心体验</a></li>
+        <li><a href="#halls">影厅配置</a></li>
+        <li><a href="#screenings">热映与选座</a></li>
+        <li><a href="#hi-tech">技术解读</a></li>
+        <li><a href="#news">影院动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#screenings">立即选座</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">LASER · DOLBY · 4K GIANT SCREEN</span>
+        <h1 id="hero-title">y5k99新视觉影院<br><em>让光影真正包围你</em></h1>
+        <p class="lead">y5k99新视觉影院以激光放映与全景声系统为核心，重新定义沉浸式观影体验。从银幕亮度到座椅倾角，从空气循环到耳边声场，我们把每一个细节都调校到恰到好处，让观众在第一分钟就被画面吸进去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screenings">查看今日场次</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+        </div>
+        <div class="hero-stat">
+          <div><b>8</b><span>特色影厅</span></div>
+          <div><b>4K</b><span>激光巨幕</span></div>
+          <div><b>64</b><span>全景声声道</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="y5k99新视觉影院激光厅内景，弧形银幕与阶梯式观众席" loading="eager" width="1000" height="625">
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心体验 -->
+  <section id="experience" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心体验</span>
+        <h2 id="exp-title">为什么观众愿意把周末交给 y5k99 新视觉影院</h2>
+        <p>影院的价值不只在银幕尺寸，更在于整套视听系统的协同。y5k99新视觉影院把放映、声学、座椅与空间动线当作一个整体来设计，让沉浸式观影体验成为一种稳定、可复现的日常。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="ico">光</div>
+          <h3>激光光源放映</h3>
+          <p>双机激光方案让画面亮度稳定在更高区间，暗部层次不再糊成一片，高速运动镜头依然干净利落，长时间观看眼睛更轻松。</p>
+        </article>
+        <article class="card">
+          <div class="ico">声</div>
+          <h3>全景声音场</h3>
+          <p>顶棚与侧墙音箱阵列共同构建三维声场，雨滴、脚步声与远处引擎各自有明确位置，观众感受到的是被声音包裹而非被音量冲击。</p>
+        </article>
+        <article class="card">
+          <div class="ico">座</div>
+          <h3>阶梯式宽排座椅</h3>
+          <p>每排升高足够角度，前排头部不会遮挡银幕下沿；座椅宽度与过道间距按人体工学重新计算，长时间观影腿部有充分活动空间。</p>
+        </article>
+        <article class="card">
+          <div class="ico">空</div>
+          <h3>独立新风循环</h3>
+          <p>影厅独立新风系统按每小时多次换气运行，配合低噪静压送风，银幕前几乎没有气流扰动，观影环境清爽而不闷。</p>
+        </article>
+        <article class="card">
+          <div class="ico">选</div>
+          <h3>在线选座不排队</h3>
+          <p>观众可以在到店前完成选座与支付，到店后凭二维码直接入场。遇到改期或换座，也能在开场前自助完成调整，流程清晰。</p>
+        </article>
+        <article class="card">
+          <div class="ico">享</div>
+          <h3>轻食与会员权益</h3>
+          <p>低异味爆米花与冷萃饮品在入场前集中供应，避免影厅内气味干扰。会员日购票折扣、生日礼遇与积分兑换长期开放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影厅配置 -->
+  <section id="halls" class="alt" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影厅配置</span>
+        <h2 id="halls-title">八个特色影厅，对应八种观看需求</h2>
+        <p>不同影片对银幕比例、声场与座椅的要求并不相同。y5k99新视觉影院按内容类型划分影厅，让每一部片子都能找到合适的呈现方式。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="y5k99新视觉影院4K巨幕厅，观众席呈弧形排列面向银幕" loading="lazy" width="900" height="675">
+        </div>
+        <div>
+          <h3 style="color:var(--brand);font-size:1.2rem">按内容匹配厅型，是沉浸感的第一道保险</h3>
+          <p style="color:var(--muted)">巨幕厅适合大场面与高帧率影片；全沉浸厅以包裹式声场见长；精品厅座位更少、间距更大，适合剧情片与点映场。我们会在售票页标注厅型特点，观众可以依影片类型自主选择。</p>
+          <ul class="checklist">
+            <li>巨幕激光厅：高亮银幕配合宽视角，动作片与科幻片首选</li>
+            <li>全景声沉浸厅：顶置音箱阵列，音乐片与灾难片声场更完整</li>
+            <li>精品小厅：座位数量少、阶梯落差大，适合文艺片与首映场</li>
+            <li>亲子厅：柔光照明与可调音量区间，兼顾儿童与家长</li>
+            <li>情侣厅：双人沙发座位与独立扶手，间距宽松</li>
+            <li>点映厅：支持小型主创见面会与映后交流</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热映与选座 -->
+  <section id="screenings" aria-labelledby="screenings-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热映与选座</span>
+        <h2 id="screenings-title">今日在映影片与场次安排</h2>
+        <p>输入片名关键词即可快速筛选，或按厅型标签查看场次。以下场次每日按时刻表更新，实际以购票页为准。喜欢某部影片可以点亮爱心，收藏后到店时更容易找到它。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名、厅型或类型，如：星际、巨幕" aria-label="搜索影片">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="按厅型筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="巨幕" aria-pressed="false">巨幕厅</button>
+          <button class="chip" type="button" data-filter="全景声" aria-pressed="false">全景声</button>
+          <button class="chip" type="button" data-filter="精品" aria-pressed="false">精品厅</button>
+          <button class="chip" type="button" data-filter="亲子" aria-pressed="false">亲子厅</button>
+        </div>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的场次，换个关键词或点击“全部”试试看。</p>
+
+      <div class="grid cols-3" id="filmGrid">
+
+        <article class="film" data-title="星际回声 科幻 巨幕 全景声" data-tags="巨幕 全景声">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="《星际回声》巨幕厅放映海报，深空星云画面" loading="lazy" width="700" height="438">
+            <span class="tag">巨幕厅</span>
+          </div>
+          <div class="body">
+            <h3>星际回声</h3>
+            <p class="meta">科幻 / 148 分钟 / 激光巨幕</p>
+            <p>深空航行题材，长镜头与静默段落较多，巨幕厅的高亮度让星云层次得以保留。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">268</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥68</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-title="潮汐之城 剧情 全景声 精品" data-tags="全景声 精品">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="《潮汐之城》海报，傍晚城市天际线与水面反光" loading="lazy" width="700" height="438">
+            <span class="tag">全景声厅</span>
+          </div>
+          <div class="body">
+            <h3>潮汐之城</h3>
+            <p class="meta">剧情 / 122 分钟 / 全景声</p>
+            <p>城市生活题材，环境声极其丰富，全景声厅的海浪与街道声场层次分明。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">193</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥58</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-title="机械季风 动作 巨幕" data-tags="巨幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=80" alt="《机械季风》海报，工业风格机械结构与光影" loading="lazy" width="700" height="438">
+            <span class="tag">巨幕厅</span>
+          </div>
+          <div class="body">
+            <h3>机械季风</h3>
+            <p class="meta">动作 / 135 分钟 / 激光巨幕</p>
+            <p>高强度动作段落密集，激光放映避免了快速镜头下的拖影，观感更利落。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">341</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥72</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-title="云上牧场 亲子 动画" data-tags="亲子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="《云上牧场》动画海报，天空与草场的柔和色调" loading="lazy" width="700" height="438">
+            <span class="tag">亲子厅</span>
+          </div>
+          <div class="body">
+            <h3>云上牧场</h3>
+            <p class="meta">动画 / 96 分钟 / 亲子厅</p>
+            <p>亲子厅提供柔光照明与音量上限设置，画面色彩温和，适合全家一起观看。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">157</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥48</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-title="冬夜来信 剧情 精品" data-tags="精品">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?auto=format&fit=crop&w=700&q=80" alt="《冬夜来信》海报，雪夜窗边暖光场景" loading="lazy" width="700" height="438">
+            <span class="tag">精品厅</span>
+          </div>
+          <div class="body">
+            <h3>冬夜来信</h3>
+            <p class="meta">剧情 / 108 分钟 / 精品厅</p>
+            <p>对白与细节见长，精品厅座位少、间距大，能把声音的细微层次交代清楚。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥56</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-title="深海频谱 纪录 全景声" data-tags="全景声">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=80" alt="《深海频谱》纪录片海报，深蓝海水与光线穿透" loading="lazy" width="700" height="438">
+            <span class="tag">全景声厅</span>
+          </div>
+          <div class="body">
+            <h3>深海频谱</h3>
+            <p class="meta">纪录 / 88 分钟 / 全景声</p>
+            <p>水下低频与鲸类声响在全景声厅中分布自然，是全厅型最值得体验的纪录片之一。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">226</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥52</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 技术解读 -->
+  <section id="hi-tech" class="alt" aria-labelledby="tech-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">技术解读</span>
+        <h2 id="tech-title">看懂 y5k99 新视觉影院的技术配置</h2>
+        <p>影院参数常被写成术语堆砌，其实每一项都对应观众能直接感受到的差别。下面用通俗的方式说明 y5k99新视觉影院在放映、声学与空间上的关键选择。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>亮度与对比度：不是越亮越好</h3>
+          <p>激光光源的优势在于亮度衰减小、色域宽。我们把常规影厅亮度维持在一个稳定区间，让暗场有细节、亮场不过曝。对比度靠的是光学系统与银幕增益的配合，而不是单纯拉高亮度。</p>
+        </article>
+        <article class="card">
+          <h3>银幕曲率与视角</h3>
+          <p>过度弯曲的银幕会带来边缘变形，平直或微弧更利于保持画面几何准确。y5k99新视觉影院根据厅型宽度选择合适曲率，并调整前排座位角度，让最左与最右的观众都能完整看清银幕边缘。</p>
+        </article>
+        <article class="card">
+          <h3>声道数量与声场定位</h3>
+          <p>声道数量只是基础，关键在于音箱位置与调试时间。全景声与沉浸式方案需要在厅内反复测量声压与延时，让左右声场保持平衡。观众感受到的“声音从头顶来”，来自精确的定位而非更大的音量。</p>
+        </article>
+        <article class="card">
+          <h3>银幕清洁与光学维护</h3>
+          <p>银幕表面积灰会直接影响对比度，尤其在高亮度场景下形成灰雾。我们按固定周期对银幕做低伤害清洁，同时检查镜头与滤网状态，保证每场放映前画面干净通透。</p>
+        </article>
+        <article class="card">
+          <h3>座椅与视线设计</h3>
+          <p>视线遮挡是观影体验的最大敌人。阶梯落差、排距与座椅靠背角度需要联动计算。我们的座席按“中前排为最佳区”来布局，并在选座图中标注推荐位置，减少盲选带来的落差。</p>
+        </article>
+        <article class="card">
+          <h3>影厅声学处理</h3>
+          <p>墙面吸音与扩散材料按频率分段布置，避免低频堆积与高频反射。音效师在调音时以多个座位位置为参考点，让不同排数听到的声场差异保持在可接受范围之内，这正是沉浸式观影体验的底层保障。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section class="stats" aria-label="影院运营数据">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b>8</b><span>特色影厅</span></div>
+        <div class="stat"><b>1,860</b><span>总座席数</span></div>
+        <div class="stat"><b>97.6%</b><span>放映设备完好率</span></div>
+        <div class="stat"><b>4.9</b><span>观众满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影院动态 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影院动态</span>
+        <h2 id="news-title">近期活动与放映资讯</h2>
+        <p>从设备升级到主题点映，y5k99新视觉影院的每一次调整都以观众体验为出发点。以下为近期值得关注的信息。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>全景声厅完成年度声学复检</h3>
+          <p>技术团队对全景声厅的 64 个声道逐一测量，重新校准延时与声压平衡，顶置音箱阵列的定位精度进一步提升，观众在音乐片中的包围感更加连贯。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>周末早场增设精品厅经典重映</h3>
+          <p>每周六、周日上午在精品厅安排经典影片重映，座位数量控制在 78 座，放映前提供 10 分钟导赏，适合希望安静观影的观众。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>亲子厅调整音量上限与照明方案</h3>
+          <p>亲子厅将峰值音量下调并增加柔光地灯，家长可在影厅内更从容地照顾低龄儿童，影厅入口增设了临时休息区。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>会员积分兑换范围扩大至全厅型</h3>
+          <p>积分可兑换的场次从普通厅扩展至巨幕厅与全景声厅，会员日购票折扣同步保留，兑换规则在购票页的权益说明中可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">来 y5k99 新视觉影院前，你可能想知道的</h2>
+        <p>以下问题按观众咨询频率整理，涵盖选座、入场与团体包场等实际场景。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巨幕厅和全景声厅应该怎么选？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以画面规模与动作为主的影片，优先选择激光巨幕厅，银幕亮度与视角能带来更直接的冲击；以声音设计、环境氛围或音乐表现见长的影片，则更适合全景声沉浸厅。两个厅型在售票页都有标注，选座图区效果也可以提前查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线选座后还能改期或换座吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开场前一定时间内支持自助改期与换座，具体时限以购票页提示为准。若影片已开始放映，因不可抗力未能入场的观众，可凭购票记录到影厅服务台咨询处理方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影厅内可以携带外食吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>气味浓烈或包装声响较大的食物不建议带入影厅，以免影响其他观众。影厅前台提供的爆米花与饮品经过低气味配方处理，可以放心在手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团体包场与映后活动如何预约？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精品厅与点映厅支持团体现购包场、映后交流与小型首映活动。可通过影厅前台或电话联系咨询，工作人员会根据人数、时段与影片类型给出厅型建议与报价方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亲子厅对身高和年龄有要求吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>亲子厅不设硬性身高限制，但建议家长陪同低龄儿童观看。厅内照明与音量都经过调整，座椅旁预留了临时放置物品的空间，方便照看孩子。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员积分怎么获得与使用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>购票与轻食消费均可累积积分，积分可用于兑换场次、升级厅型或兑换观影周边。会员日购票享受额外折扣，具体规则在个人中心权益页随时可查。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">挑一个厅，看一场好片</h2>
+      <p>在 y5k99新视觉影院，选座、入场、观影全程顺畅。现在查看今日场次，把沉浸式观影体验留给自己。</p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem">
+        <a class="btn btn-dark" href="#screenings">查看今日场次</a>
+        <a class="btn" style="background:#fff;color:#1b2a4a" href="#faq">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>y5k99新视觉影院</h3>
+        <p>专注激光放映与全景声技术的城市影院品牌，提供沉浸式观影体验、在线选座、团体包场与会员权益服务。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#experience">核心体验</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#screenings">热映与选座</a></li>
+          <li><a href="#hi-tech">技术解读</a></li>
+          <li><a href="#news">影院动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <ul>
+          <li>地址：星耀路188号视听中心 L5</li>
+          <li>营业时间：09:00 — 次日 02:00</li>
+          <li>咨询电话：021-6688 9999</li>
+          <li>交通：地铁2号线视听中心站 B 口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 y5k99新视觉影院 版权所有</span>
+      <span>激光影厅 · 沉浸式观影体验 · 4K巨幕</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.innerHTML = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.innerHTML = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 影片搜索 + 标签筛选 */
+  var searchInput = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(f){
+      var dataTitle = (f.getAttribute('data-title') || '').toLowerCase();
+      var tags = (f.getAttribute('data-tags') || '');
+      var matchKw = !kw || dataTitle.indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      f.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选场次');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      likeBtn.classList.toggle('on', !on);
+      numEl.textContent = on ? (n - 1) : (n + 1);
+      showToast(on ? '已取消喜欢' : '已标记喜欢，场次推荐会参考你的偏好');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var favOn = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', favOn ? 'false' : 'true');
+      favBtn.classList.toggle('on', !favOn);
+      favBtn.textContent = favOn ? '☆ 收藏' : '★ 已收藏';
+      showToast(favOn ? '已取消收藏' : '已加入收藏，到店时更容易找到');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    faqItems.forEach(function(item){
+      if(item.classList.contains('open')){
+        var a = item.querySelector('.faq-a');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
